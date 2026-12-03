@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Live vibration condition monitoring schematic placeholder">
+  <rect width="800" height="500" fill="#F4F6F8"/>
+  <rect x="24" y="24" width="752" height="452" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <!-- Axes -->
+  <line x1="120" y1="240" x2="680" y2="240" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="120" y1="120" x2="120" y2="360" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Damped vibration signal -->
+  <polyline fill="none" stroke="#1B4965" stroke-width="2.2"
+    points="120,240 155,148 190,322 225,165 260,308 295,180 330,295 365,195 400,282 435,208 470,270 505,216 540,260 575,224 610,252 645,233 680,240"/>
+  <!-- MEMS sensor badge -->
+  <rect x="520" y="110" width="145" height="36" rx="4" fill="#EDF3F7" stroke="#1B4965" stroke-width="1.4"/>
+  <text x="592" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#1B4965">MEMS Accelerometer</text>
+  <text x="400" y="432" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.4" fill="#667085">VISUAL PLACEHOLDER · LIVE CONDITION MONITORING</text>
+</svg>

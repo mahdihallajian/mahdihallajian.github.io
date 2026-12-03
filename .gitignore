@@ -1,0 +1,12 @@
+# Build outputs and Python caches
+dist/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+
+# Keep the original Word CV local rather than publishing a draft to GitHub
+Mahdi-Hallajian-CV.docx

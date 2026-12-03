@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Self-learning crawler robot schematic placeholder">
+  <rect width="800" height="500" fill="#F4F6F8"/>
+  <rect x="24" y="24" width="752" height="452" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <line x1="120" y1="315" x2="680" y2="315" stroke="#CBD5E1" stroke-width="2"/>
+  <g stroke="#1B4965" stroke-width="2" fill="#EDF3F7">
+    <rect x="255" y="218" width="160" height="56" rx="6"/>
+    <polyline points="415,246 490,204 560,264 590,315" fill="none"/>
+    <polyline points="255,254 205,294 185,315" fill="none"/>
+    <circle cx="415" cy="246" r="7" fill="#1B4965"/>
+    <circle cx="490" cy="204" r="7" fill="#1B4965"/>
+    <circle cx="560" cy="264" r="7" fill="#1B4965"/>
+  </g>
+  <!-- Forward RL motion arrow -->
+  <line x1="470" y1="145" x2="635" y2="145" stroke="#1B4965" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <polygon points="635,139 648,145 635,151" fill="#1B4965"/>
+  <text x="550" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475467">RL policy locomotion</text>
+  <text x="400" y="432" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.4" fill="#667085">VISUAL PLACEHOLDER · SELF-LEARNING CRAWLER ROBOT</text>
+</svg>

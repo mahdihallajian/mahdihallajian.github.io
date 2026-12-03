@@ -1,0 +1,64 @@
+/* Design tokens for Mahdi Hallajian's academic website */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces & Ink */
+  --bg: #FAFAF9;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #F3F4F6;
+  --ink: #14181F;
+  --ink-secondary: #475467;
+  --ink-muted: #667085;
+
+  /* Restrained Academic Navy Accent */
+  --accent: #1B4965;
+  --accent-hover: #12344A;
+  --accent-soft: #EDF3F7;
+  --accent-contrast: #FFFFFF;
+
+  /* Borders & Hairlines */
+  --border: #E5E7EB;
+  --border-strong: #CBD5E1;
+  --header-bg: rgba(250, 250, 249, 0.9);
+
+  /* Typography */
+  --font-serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 960px;
+  --prose-max: 66ch;
+  --header-height: 64px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.25rem;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0F1419;
+  --bg-elevated: #161D24;
+  --bg-subtle: #1D2630;
+  --ink: #F2F4F7;
+  --ink-secondary: #B6C2CF;
+  --ink-muted: #8B98A5;
+
+  --accent: #7AB8DF;
+  --accent-hover: #9BCBE8;
+  --accent-soft: #1A2B38;
+  --accent-contrast: #0F1419;
+
+  --border: #25303B;
+  --border-strong: #374656;
+  --header-bg: rgba(15, 20, 25, 0.9);
+}

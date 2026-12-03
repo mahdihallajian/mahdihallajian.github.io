@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Hiking and mountaineering placeholder">
+  <rect width="480" height="320" fill="#F4F6F8"/>
+  <rect x="14" y="14" width="452" height="292" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <polyline points="70,225 170,120 245,190 325,100 410,225" fill="none" stroke="#1B4965" stroke-width="2"/>
+  <circle cx="368" cy="84" r="14" fill="#EDF3F7" stroke="#1B4965" stroke-width="1.6"/>
+  <text x="240" y="274" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" letter-spacing="1.2" fill="#667085">PHOTO PLACEHOLDER · HIKING</text>
+</svg>
