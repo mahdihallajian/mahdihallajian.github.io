@@ -20,6 +20,51 @@ def _section_header(eyebrow: str, title: str, intro: str = "", heading_id: str =
     )
 
 
+def _render_kicker(cfg: dict, data: dict) -> str:
+    """Render hero kicker items, safely resolving internal project/section links."""
+    profile = data["profile"]
+    items = profile.get("kicker_items")
+    if not items:
+        return esc(profile.get("kicker", ""))
+
+    sections = cfg["SECTIONS"]
+    base_path = cfg["SITE"]["base_path"]
+    detail_pages_enabled = cfg["FEATURES"].get("project_detail_pages", True)
+    visible_projects = {
+        p["slug"]: p for p in data["projects"]["items"] if p.get("visible", True)
+    }
+
+    parts = []
+    for item in items:
+        text_html = esc(item["text"])
+        href = None
+        slug = item.get("project_slug")
+        if slug:
+            project = visible_projects.get(slug)
+            if sections.get("projects", False) and project:
+                href = f"#project-{esc(slug)}"
+            elif detail_pages_enabled and project and project.get("detail_page", True):
+                href = esc(url_for(f"/projects/{slug}/", base_path))
+            elif sections.get("experience", False):
+                href = "#experience"
+        elif item.get("href"):
+            raw_href = item["href"]
+            if raw_href.startswith("#"):
+                target_key = raw_href[1:].replace("-", "_")
+                if sections.get(target_key, False):
+                    href = esc(raw_href)
+            else:
+                href = esc(url_for(raw_href, base_path))
+
+        if href:
+            parts.append(f'<a class="hero__kicker-link" href="{href}">{text_html}</a>')
+        else:
+            parts.append(f"<span>{text_html}</span>")
+
+    sep = '<span class="hero__kicker-sep" aria-hidden="true">|</span>'
+    return sep.join(parts)
+
+
 def render_home(cfg: dict, data: dict) -> str:
     profile = data["profile"]
     base_path = cfg["SITE"]["base_path"]
@@ -58,7 +103,7 @@ def render_home(cfg: dict, data: dict) -> str:
     return f"""  <section id="home" class="section section--hero" aria-labelledby="hero-name">
     <div class="container hero">
       <div class="hero__header">
-        <p class="hero__kicker">{esc(profile['kicker'])}</p>
+        <p class="hero__kicker">{_render_kicker(cfg, data)}</p>
         <h1 id="hero-name" class="hero__name">{esc(profile['name'])}</h1>
       </div>
       <figure class="hero__photo-figure">
@@ -161,7 +206,7 @@ def _render_project_card(project: dict, base_path: str, detail_pages_enabled: bo
     if footer_links:
         footer_html = f'<div class="project-card__footer">{" ".join(footer_links)}</div>'
 
-    return f"""        <article class="project-card">
+    return f"""        <article id="project-{esc(project['slug'])}" class="project-card">
           <div class="project-card__thumb">
             <img src="{esc(img_src)}" alt="{esc(project['image_alt'])}" loading="lazy" width="800" height="500">
           </div>
@@ -203,7 +248,7 @@ def render_projects(cfg: dict, data: dict) -> str:
                 f'<span>{esc(ext["label"])}</span>{icon("external")}</a>'
             )
 
-        featured_html = f"""      <article class="project-featured">
+        featured_html = f"""      <article id="project-{esc(featured['slug'])}" class="project-featured">
         <div>
           <p class="project-featured__eyebrow">Featured Initiative · {esc(featured['category'])}</p>
           <h3 class="project-featured__title">{esc(featured['title'])}</h3>

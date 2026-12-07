@@ -7,18 +7,15 @@ CV download link, or external profile links.
 
 PROFILE = {
     "name": "Mahdi Hallajian",
-    "kicker": "M.Sc. in Computer Science · Sharif University of Technology",
+    "kicker": "Co-Founder of Ganje · CS & Mechanical Eng",
     "headline": (
-        "Bridging computer science, optimization, and real-world logistics "
-        "and intelligent systems."
+        "Engineer, computer scientist, and startup co-founder working on AI, robotics, and real-world operational problems."
     ),
     "intro": (
-        "Trained in Mechanical Engineering at the University of Tehran and "
+        "Studied Mechanical Engineering at the University of Tehran and "
         "Computer Science at Sharif University of Technology, I have also "
         "spent the past several years co-founding and scaling Ganje, a "
-        "nationwide smart locker and PUDO logistics network. My academic "
-        "focus sits at the intersection of combinatorial optimization, "
-        "operations research, routing, and applied machine learning."
+        "nationwide smart locker and PUDO logistics network."
     ),
     "research_direction_label": "Research Focus",
     "research_direction": (
@@ -30,7 +27,7 @@ PROFILE = {
     # and set `"is_placeholder": False`.
     "photo": {
         "src": "/images/mahdi-photo.JPG",
-        "alt": "Portrait placeholder for Mahdi Hallajian",
+        "alt": "Portrait of Mahdi Hallajian",
         "is_placeholder": False,
         "caption": "",
     },
