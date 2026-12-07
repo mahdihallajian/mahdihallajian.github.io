@@ -56,7 +56,7 @@ SECTIONS = {
     "experience": True,
     "skills": True,
     "beyond_academia": True,
-    "contact": True,
+    "contact": False,
 }
 
 
