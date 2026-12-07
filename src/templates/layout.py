@@ -191,8 +191,8 @@ def render_page(
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <span>&copy; 2026 {esc(site['name'])}. Built as a lightweight static academic site.</span>
-      <a class="site-footer__top" href="{esc(top_href)}">Back to top</a>
+      <span>&copy; 2026 {esc(site['name'])}.</span>
+      <a class="site-footer__top" href="{esc(top_href)}"><span>Back to top</span>{icon("arrow-up")}</a>
     </div>
   </footer>
 

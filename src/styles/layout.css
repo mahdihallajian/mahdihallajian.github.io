@@ -293,6 +293,9 @@ html.js-enhanced[data-animations="true"] .reveal.is-visible {
 }
 
 .site-footer__top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   color: var(--ink-secondary);
   text-decoration: none;
 }
