@@ -172,7 +172,7 @@ def render_page(
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="site-brand" href="{esc(home_url)}">{esc(site['name'])}</a>
+      <a class="site-brand" href="{esc(home_url)}" aria-label="{esc(site['name'])} — Home">{esc(site.get('brand', site['name']))}</a>
       <div class="site-header__controls">
         <nav class="site-nav" aria-label="Primary navigation">
           {nav_links_html}

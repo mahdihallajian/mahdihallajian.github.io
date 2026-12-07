@@ -17,6 +17,7 @@ import os
 
 SITE = {
     "name": "Mahdi Hallajian",
+    "brand": "MH",
     "title": "Mahdi Hallajian — Computer Science, Optimization & Intelligent Systems",
     "description": (
         "Personal academic website of Mahdi Hallajian — M.Sc. in Computer Science "
